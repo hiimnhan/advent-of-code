@@ -4,6 +4,8 @@ This is my tried-and-true Python utility package for the phenomenal [Advent of C
 
 Additionally, Over in the main repo, I include a step-by-step [explanation of each puzzle](https://advent-of-code.xavd.id/) if you're in the learning mood!
 
+Template from [xavdid](https://github.com/xavdid/advent-of-code)
+
 ## Quickstart
 
 To use this base class for your own solutions:
